@@ -2,9 +2,9 @@
 
 Tên nhóm: cá nhân (nhóm 1 người) · Lớp: L3B · Repo: K5-L3B-Track3-Day21-NguyenTrongNghia-2A202603835-LoRASFT
 
-| STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
-|---|---|---|---|---|
-| 1 | Nguyen Trong Nghia (trưởng nhóm) | 2A202603835 | Làm toàn bộ CP1–CP4 | chưa |
+| STT | Họ và tên                        | MSSV        | Vai trò             | Đã nộp link LMS |
+| --- | -------------------------------- | ----------- | ------------------- | --------------- |
+| 1   | Nguyen Trong Nghia (trưởng nhóm) | 2A202603835 | Làm toàn bộ CP1–CP4 | rồi             |
 
 # Cá nhân
 

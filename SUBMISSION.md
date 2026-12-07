@@ -10,10 +10,10 @@
 
 Không dấu, không khoảng trắng, các phần ngăn cách bằng `-`. Ghi đúng lớp của bạn: `L3A` hoặc `L3B`.
 
-| Hình thức | Mẫu | Ví dụ |
-|---|---|---|
+| Hình thức              | Mẫu                                             | Ví dụ                                            |
+| ---------------------- | ----------------------------------------------- | ------------------------------------------------ |
 | Cá nhân (nhóm 1 người) | `K5-<L3A\|L3B>-Track3-Day21-HoTen-MSSV-LoRASFT` | `K5-L3A-Track3-Day21-NguyenVanA-2201234-LoRASFT` |
-| Nhóm | `K5-<L3A\|L3B>-Track3-Day21-TenNhom-LoRASFT` | `K5-L3B-Track3-Day21-TeamAlpha-LoRASFT` |
+| Nhóm                   | `K5-<L3A\|L3B>-Track3-Day21-TenNhom-LoRASFT`    | `K5-L3B-Track3-Day21-TeamAlpha-LoRASFT`          |
 
 Repo để public, hoặc private và mời GV/TA vào.
 
@@ -47,15 +47,15 @@ Không commit token, `.env` hay khoá API (xem [RULES.md](RULES.md)).
 
 ## Checklist trước khi nộp
 
-- [ ] `python verify.py` không còn dòng `FAIL`
-- [ ] `submission/mask_audit.md` có nhận xét của nhóm và đã xoá dòng `<!-- auto -->`
-- [ ] `submission/REPORT.md` không còn ô `[điền …]`, và hai số pass^k khớp `results/compare.json`
-- [ ] Mỗi run có nhãn `live` hoặc `recorded` đúng sự thật
-- [ ] Đã commit `results/` (`git status` không còn file kết quả chưa add)
-- [ ] Link adapter và GGUF trong REPORT mở được
-- [ ] Đường tự do: `submission/DATA_CARD.md` đã điền, số overlap là 0 hoặc có giải thích
-- [ ] `TEAM.md` đủ thành viên, MSSV và phần đóng góp của từng người
-- [ ] Tên repo đúng mẫu, GV/TA truy cập được
-- [ ] **Mỗi thành viên** đã nộp link repo lên LMS
+- [x] `python verify.py` không còn dòng `FAIL`
+- [x] `submission/mask_audit.md` có nhận xét của nhóm và đã xoá dòng `<!-- auto -->`
+- [x] `submission/REPORT.md` không còn ô `[điền …]`, và hai số pass^k khớp `results/compare.json`
+- [x] Mỗi run có nhãn `live` hoặc `recorded` đúng sự thật
+- [x] Đã commit `results/` (`git status` không còn file kết quả chưa add)
+- [x] Link adapter và GGUF trong REPORT mở được
+- [x] Đường tự do: `submission/DATA_CARD.md` đã điền, số overlap là 0 hoặc có giải thích
+- [x] `TEAM.md` đủ thành viên, MSSV và phần đóng góp của từng người
+- [x] Tên repo đúng mẫu, GV/TA truy cập được
+- [x] **Mỗi thành viên** đã nộp link repo lên LMS
 
 Cách chấm: [RUBRIC.md](RUBRIC.md).
